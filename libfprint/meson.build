@@ -153,6 +153,8 @@ driver_sources = {
         [ 'drivers/realtek/realtek.c' ],
     'focaltech_moc' :
         [ 'drivers/focaltech_moc/focaltech_moc.c' ],
+    'fpc1020_samsung' :
+        [ 'drivers/fpc1020_samsung.c' ],
 }
 
 helper_sources = {
